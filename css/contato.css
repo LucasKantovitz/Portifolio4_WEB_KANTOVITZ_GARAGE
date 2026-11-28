@@ -1,0 +1,119 @@
+.container-contato {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 20px;
+    align-items: flex-start;
+}
+
+.form-secao, .info-secao {
+    background-color: #2b2b2b;
+    padding: 30px;
+    border-radius: 10px;
+    flex: 1;
+    min-width: 300px;
+    border: 1px solid #333;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+}
+
+h2 {
+    color: #d32f2f;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+}
+
+.formulario label {
+    color: #ccc;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.formulario input, .formulario textarea {
+    background-color: #1a1a1a;
+    color: #fff;
+    border: 1px solid #444;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    font-family: inherit;
+}
+
+.formulario input:focus, .formulario textarea:focus {
+    outline: none;
+    border-color: #d32f2f;
+}
+
+.btn-enviar {
+    background-color: #d32f2f;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.btn-enviar:hover {
+    background-color: #fff;
+    color: #111;
+}
+
+.info-secao p {
+    color: #ccc;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.mapa-container {
+    margin-top: 20px;
+    border-radius: 5px;
+    overflow: hidden;
+    border: 2px solid #1a1a1a;
+}
+/* tabelas das telas de consulta */
+.tabela {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.tabela th, .tabela td {
+    border-bottom: 1px solid #444;
+    padding: 10px;
+    text-align: left;
+    color: #ccc;
+}
+
+.tabela th {
+    color: #d32f2f;
+}
+
+.tabela a {
+    color: #d32f2f;
+}
+
+.busca {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.busca input {
+    flex: 1;
+    background-color: #1a1a1a;
+    color: #fff;
+    border: 1px solid #444;
+    padding: 10px;
+    border-radius: 5px;
+}
