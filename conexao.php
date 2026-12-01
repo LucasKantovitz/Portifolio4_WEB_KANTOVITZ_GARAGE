@@ -1,7 +1,7 @@
 <?php
 $host  = "localhost";
 $user  = "root";
-$senha = "sua_senha";
+$senha = ""; // coloque aqui a senha do seu MySQL
 $banco = "kantovitz_garage";
 
 try {
